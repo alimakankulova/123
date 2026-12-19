@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ru-KZ">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Алима Канкулова — психиатр, психотерапевт в Астане</title>
+  <meta name="claude:search" content="Одностраничный сайт врача-психиатра и психотерапевта Алимы Канкуловой. Посетитель узнаёт о трёх направлениях помощи, формате и стоимости онлайн-консультации, читает ответы на частые вопросы и переходит к записи. Яркий бирюзово-индиго дизайн с плиточной сеткой на первом экране и портретом врача. Лендинг, личный сайт врача.">
+  <meta name="description" content="Консультации врача-психиатра и психотерапевта Алимы Канкуловой. Помощь при тревожности, депрессивных состояниях и медицинское сопровождение снижения веса. Запись онлайн.">
+  <!-- До утверждения сайта индексация закрыта. Перед запуском удалить эту строку и обновить robots.txt -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- TODO: указать домен после его выбора -->
+  <!-- <link rel="canonical" href="https://ДОМЕН/"> -->
+  <meta name="theme-color" content="#0B7A6E">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_KZ">
+  <meta property="og:title" content="Алима Канкулова — психиатр, психотерапевт в Астане">
+  <meta property="og:description" content="Помощь при тревожности, депрессивных состояниях и медицинское сопровождение снижения веса. Онлайн-консультации.">
+  <!-- TODO: после выбора домена -->
+  <!-- <meta property="og:url" content="https://ДОМЕН/"> -->
+  <!-- <meta property="og:image" content="https://ДОМЕН/assets/portrait.webp"> -->
+
+  <link rel="preload" as="image" href="assets/portrait.webp" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Алима Канкулова",
+    "medicalSpecialty": "Psychiatric",
+    "description": "Врач-психиатр, психотерапевт. Онлайн-консультации.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Астана", "addressCountry": "KZ" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="draft-banner" id="draft-banner" hidden>
+    Черновик сайта: не публиковать до заполнения контактов и согласования текстов.
+  </div>
+
+  <!-- Сезонная плашка: заполняется из js/seasonal.js -->
+  <div class="season-banner" id="season-banner" hidden>
+    <div class="container season-inner">
+      <span class="season-icon" id="season-icon" aria-hidden="true"></span>
+      <p><strong id="season-title"></strong> <span id="season-text"></span></p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">АК</span>
+        <span class="brand-text">
+          <span class="brand-name">Алима Канкулова</span>
+          <span class="brand-role">психиатр · психотерапевт</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Меню</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#services">Услуги</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#process">Консультация</a></li>
+          <li><a href="#pricing">Стоимость</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm header-cta" href="#contacts" data-cta="header">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+      <div class="season-decor" id="season-decor" aria-hidden="true"></div>
+
+      <div class="container hero-bento">
+        <div class="tile tile-text hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-config="hero.caption">Астана · Онлайн-консультации</span></p>
+          <h1>Алима <span class="accent-text">Канкулова</span></h1>
+          <p class="hero-subtitle">Врач-психиатр, психотерапевт</p>
+          <p class="hero-lead">Профессиональная помощь при тревожности, депрессивных состояниях и трудностях со снижением веса. Индивидуальный подход, медицинская оценка и психотерапия с уважением к вашей личности.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contacts" data-cta="hero">Записаться на консультацию <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost btn-lg" href="#services">Узнать об услугах</a>
+          </div>
+        </div>
+
+        <figure class="tile tile-photo hero-portrait" id="hero-portrait">
+          <img src="assets/portrait.webp" width="1086" height="1448" alt="Алима Канкулова, врач-психиатр, психотерапевт" fetchpriority="high" decoding="async">
+          <figcaption class="photo-caption">
+            <span class="photo-name">Алима Канкулова</span>
+            <span class="photo-role">врач-психиатр, психотерапевт</span>
+          </figcaption>
+        </figure>
+
+        <ul class="hero-facts">
+          <li class="tile tile-fact tone-mint"><span class="fact-ico" aria-hidden="true">◎</span><span class="fact-title">Онлайн</span><span class="fact-text">формат консультаций</span></li>
+          <li class="tile tile-fact tone-lilac"><span class="fact-ico" aria-hidden="true">◷</span><span class="fact-title" data-config="pricing.online.duration">45–50 минут</span><span class="fact-text">длительность встречи</span></li>
+          <li class="tile tile-fact tone-peach"><span class="fact-ico" aria-hidden="true">✦</span><span class="fact-title">КПТ</span><span class="fact-text">и другие методы психотерапии</span></li>
+          <li class="tile tile-fact tone-dark"><span class="fact-ico" aria-hidden="true">◈</span><span class="fact-title">Врачебная тайна</span><span class="fact-text">информация защищена законом</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Тревожность</span><span>Панические атаки</span><span>Депрессивные состояния</span><span>Эмоциональное истощение</span><span>Нарушения сна</span><span>Пищевое поведение</span><span>Снижение веса</span><span>Психотерапия</span>
+        <span>Тревожность</span><span>Панические атаки</span><span>Депрессивные состояния</span><span>Эмоциональное истощение</span><span>Нарушения сна</span><span>Пищевое поведение</span><span>Снижение веса</span><span>Психотерапия</span>
+      </div>
+    </div>
+
+    <!-- Услуги -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="kicker">Направления</p>
+        <h2 id="services-title">С чем я <span class="accent-text">помогаю</span></h2>
+        <p class="section-lead">Три равноправных направления практики. На первой консультации мы вместе определим, что подходит именно вам.</p>
+
+        <div class="cards cards-3">
+          <article class="card service-card tone-mint">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M3 12h3l2-5 4 10 2-5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Тревожность</h3>
+            <p>Постоянное беспокойство, панические атаки, страхи, навязчивые мысли, мышечное напряжение, тревожное избегание и нарушения сна. На консультации оцениваются причины и механизмы состояния, обсуждаются психотерапия и медикаментозное лечение при показаниях.</p>
+            <h4 class="card-subtitle">С чем обращаются</h4>
+            <ul class="tag-list">
+              <li>Панические атаки</li>
+              <li>Постоянное беспокойство</li>
+              <li>Навязчивые мысли и страхи</li>
+              <li>Нарушения сна</li>
+              <li>Избегание ситуаций</li>
+            </ul>
+            <a class="btn btn-dark card-cta" href="#contacts" data-cta="service_anxiety">Записаться</a>
+          </article>
+
+          <article class="card service-card tone-lilac">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 3v3M12 18v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M3 12h3M18 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Депрессивные состояния</h3>
+            <p>Снижение настроения, потеря интереса, эмоциональное истощение, самокритика, чувство вины, снижение энергии. Цель — оценить состояние, определить тактику помощи и постепенно восстановить повседневную активность.</p>
+            <h4 class="card-subtitle">С чем обращаются</h4>
+            <ul class="tag-list">
+              <li>Сниженное настроение</li>
+              <li>Потеря интереса</li>
+              <li>Эмоциональное истощение</li>
+              <li>Чувство вины, самокритика</li>
+              <li>Нехватка сил</li>
+            </ul>
+            <a class="btn btn-dark card-cta" href="#contacts" data-cta="service_depression">Записаться</a>
+          </article>
+
+          <article class="card service-card tone-peach">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Медицинское сопровождение снижения веса</h3>
+            <p>Оценка состояния здоровья, пищевого поведения, привычек и противопоказаний. Индивидуальный план, рекомендации по питанию, наблюдение и обсуждение лекарственной терапии при показаниях. Применяются только зарегистрированные препараты согласно действующим требованиям.</p>
+            <h4 class="card-subtitle">С чем обращаются</h4>
+            <ul class="tag-list">
+              <li>Трудности с контролем веса</li>
+              <li>Переедание, «заедание» эмоций</li>
+              <li>Срывы после диет</li>
+              <li>Нужен медицинский план</li>
+            </ul>
+            <a class="btn btn-dark card-cta" href="#contacts" data-cta="service_weight">Записаться</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section section-tint" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div class="about-text">
+          <p class="kicker">Обо мне</p>
+          <h2 id="about-title">Понятный план <span class="accent-text">вместо догадок</span></h2>
+          <p>Я Алима Канкулова, врач-психиатр и психотерапевт. Моя профессиональная деятельность объединяет клиническую психиатрию, психотерапию и работу с пищевым поведением.</p>
+          <p>В своей практике я использую когнитивно-поведенческий подход и другие психотерапевтические инструменты в зависимости от запроса. При наличии показаний обсуждаю медикаментозную терапию.</p>
+          <blockquote class="about-quote">Для меня важно, чтобы пациент понимал своё состояние и получал понятный план дальнейшей помощи.</blockquote>
+        </div>
+        <div class="about-experience">
+          <h3>Профессиональный опыт</h3>
+          <!-- TODO: подтвердить формулировки. Не добавлять годы стажа, дипломы и работодателей без согласования -->
+          <ul class="experience-grid">
+            <li><span class="exp-ico" aria-hidden="true">01</span>Амбулаторная психиатрия</li>
+            <li><span class="exp-ico" aria-hidden="true">02</span>Работа в отделении неврозов</li>
+            <li><span class="exp-ico" aria-hidden="true">03</span>Индивидуальная и групповая психотерапия</li>
+            <li><span class="exp-ico" aria-hidden="true">04</span>Управленческий опыт</li>
+            <li><span class="exp-ico" aria-hidden="true">05</span>Социальные проекты</li>
+          </ul>
+          <!-- Галерея документов добавляется после получения материалов -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Как проходит консультация -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <p class="kicker">Процесс</p>
+        <h2 id="process-title">Как проходит <span class="accent-text">консультация</span></h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Запись</h3>
+            <p>Вы пишете в WhatsApp, и мы согласуем удобное время.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Первая встреча</h3>
+            <p>Знакомство, обсуждение запроса и оценка состояния.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Индивидуальный план</h3>
+            <p>Психотерапия, обследования, медикаментозное лечение или направление к смежным специалистам — при необходимости.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Динамика</h3>
+            <p>Повторные консультации и оценка динамики по индивидуальному плану.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Стоимость -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="price-panel">
+          <div class="price-info">
+            <p class="kicker kicker-light">Стоимость</p>
+            <h2 id="pricing-title">Онлайн-консультация</h2>
+            <p class="price-duration" data-config="pricing.online.duration">45–50 минут</p>
+          </div>
+          <div class="price-side">
+            <p class="price-amount" data-config="pricing.online.amount">25 000 ₸</p>
+            <a class="btn btn-light btn-lg" href="#contacts" data-cta="pricing">Записаться</a>
+          </div>
+        </div>
+        <p class="price-note" id="payment-terms"></p>
+        <p class="price-note">Оплачивая консультацию, вы принимаете условия <a href="oferta.html">публичной оферты</a>.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-tint" id="faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">Частые <span class="accent-text">вопросы</span></h2>
+        <div class="faq">
+          <details>
+            <summary>Обязательно ли принимать лекарства?</summary>
+            <p>Нет. Тактика помощи определяется индивидуально по результатам оценки состояния. Медикаментозная терапия обсуждается только при наличии показаний.</p>
+          </details>
+          <details>
+            <summary>Можно ли консультироваться онлайн?</summary>
+            <p>Да, если онлайн-формат подходит вашему запросу и соответствует применимым требованиям. Это обсуждается при записи.</p>
+          </details>
+          <details>
+            <summary>Конфиденциально ли обращение?</summary>
+            <p>Медицинская информация защищается в соответствии с законодательством. Порядок ведения документации разъясняется до начала помощи.</p>
+          </details>
+          <details>
+            <summary>Сколько консультаций понадобится?</summary>
+            <p>Это зависит от состояния, целей и динамики. Ориентировочный план обсуждается на первой встрече.</p>
+          </details>
+          <details>
+            <summary>Как записаться?</summary>
+            <p>Нажмите кнопку «Записаться» на сайте и согласуйте время в WhatsApp. Пожалуйста, не отправляйте в сообщении подробности о здоровье — их лучше обсудить на консультации.</p>
+          </details>
+          <details>
+            <summary>Можно ли гарантировать снижение веса?</summary>
+            <p>Нет. Результат зависит от индивидуальных факторов, и для составления плана требуется медицинская оценка.</p>
+          </details>
+          <details>
+            <summary>Что делать в экстренной ситуации?</summary>
+            <p>Не ждите ответа в чате. При непосредственной угрозе жизни звоните в экстренные службы Казахстана: <a href="tel:103">103</a> или <a href="tel:112">112</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section-gradient" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-inner">
+        <div>
+          <h2 id="contacts-title">Запишитесь на консультацию</h2>
+          <p>Напишите в WhatsApp, чтобы согласовать удобное время. Подробности о самочувствии лучше обсудить на консультации, а не в сообщении.</p>
+          <div id="contact-actions" class="contact-actions">
+            <a class="btn btn-light btn-lg" href="#contacts" data-cta="contacts" id="contacts-whatsapp">Написать в WhatsApp</a>
+          </div>
+          <p class="contact-pending" id="contact-pending" hidden>Контакты для записи будут опубликованы после подтверждения.</p>
+          <ul class="contact-list" id="contact-list"></ul>
+        </div>
+        <aside class="emergency" aria-label="Экстренная помощь">
+          <h3>Сайт не предназначен для экстренной помощи</h3>
+          <p>При угрозе жизни звоните <a href="tel:103">103</a> или <a href="tel:112">112</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Алима Канкулова, врач-психиатр, психотерапевт</p>
+      <p class="footer-legal" id="footer-legal"></p>
+      <p class="footer-links"><a href="oferta.html">Публичная оферта</a><a href="privacy.html">Политика конфиденциальности</a></p>
+      <p class="footer-disclaimer">Информация на сайте носит ознакомительный характер и не заменяет консультацию врача.</p>
+    </div>
+  </footer>
+
+  <a class="mobile-cta btn btn-primary" href="#contacts" data-cta="mobile_sticky">Записаться на консультацию</a>
+
+  <script src="js/config.js"></script>
+  <script src="js/seasonal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
